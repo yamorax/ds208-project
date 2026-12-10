@@ -35,7 +35,7 @@ def valid_stats(stats):
 
 
 def point_outcome(winner_points, loser_points):
-    """Keep exact ties separate when counting winners who won strictly fewer points."""
+    """Count fewer points strictly and keep ties separate."""
     if winner_points < loser_points:
         return "Fewer"
     if winner_points == loser_points:
