@@ -58,7 +58,7 @@ Service points won are first-serve wins plus second-serve wins. The opponent's s
 
 ## Scope and interpretation
 
-These rates describe one season of men's Masters 1000 singles. Match length is known only at the finish. Group differences can reflect player balance and scoring structure. The season file does not say who won each rally in sequence. A broadcaster can use the totals to explain a finished match. Forecasting a future match would require a separate design.
+These rates describe one season of men's Masters 1000 singles. The eventual number of sets is unknown before play. Group differences can reflect player balance and scoring structure. The season file does not say who won each rally in sequence. A broadcaster can use the totals to explain a finished match. Forecasting a future match would require a separate design.
 
 ## Repository map
 

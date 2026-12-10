@@ -63,7 +63,7 @@ For the overall result, add counts first: 1 + 30 = 31 and 436 + 241 = 677. Divid
 
 ### 8 · Limitation and close
 
-“A match recap can accurately say that Djokovic won more points and Ruud won the match. In these nine tournaments, that kind of finish was unusual overall and much more common in three-setters. Number of sets is only known after the match. Evenly matched players could be more likely to reach a third set. I can describe the difference between the groups, but I can’t infer what would have happened if the same match had been made longer.”
+“A match recap can accurately say that Djokovic won more points and Ruud won the match. In these nine tournaments, that kind of finish was unusual overall and much more common in three-setters. Before the first serve, we do not know how many sets the players will need. Evenly matched players could be more likely to reach a third set. I can describe the difference between the groups, but I can’t infer what would have happened if the same match had been made longer.”
 
 End with the sentence on slide 8 and leave it on screen for Q&A. If you are running early, take the class back to the single straight-sets example and let them explain the scoreboard. If you are running late, shorten that example and preserve the limitation.
 
