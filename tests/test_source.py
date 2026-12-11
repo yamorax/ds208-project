@@ -26,3 +26,9 @@ class SourceTests(TestCase):
             with self.assertRaisesRegex(ValueError, "checksum"):
                 season_file(temp)
             self.assertEqual(path.read_bytes(), b"bad cache")
+
+    def test_wrong_download_never_enters_cache(self):
+        with TemporaryDirectory() as temp, patch("src.source.urlopen", return_value=BytesIO(b"wrong")):
+            with self.assertRaisesRegex(ValueError, "checksum"):
+                season_file(temp)
+            self.assertFalse((Path(temp) / FILENAME).exists())

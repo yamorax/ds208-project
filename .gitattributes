@@ -1,0 +1,3 @@
+*.ipynb text eol=lf
+*.csv text eol=lf
+data/raw/wta_matches_2025.csv -text

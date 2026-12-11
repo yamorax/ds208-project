@@ -6,17 +6,17 @@ from tempfile import NamedTemporaryFile
 from urllib.error import URLError
 from urllib.request import urlopen
 
-REVISION = "8175b463e2a8f6b482046acbe80e96cc82d44042"
-FILENAME = "atp_matches_2024.csv"
-URL = f"https://raw.githubusercontent.com/farhadGithub/tennis-atp-data/{REVISION}/data/raw/{FILENAME}"
-DIGEST = "73aec32247a0db68d8aa8fd8003eefea132905177f1cb145502d9215b53311be"
+REVISION = "83733587353df8a41f2fd4f516147d5aa83f5a8d"
+FILENAME = "wta_matches_2025.csv"
+URL = f"https://raw.githubusercontent.com/Aneeshers/tennis-sackmann-archive/{REVISION}/wta/{FILENAME}"
+DIGEST = "e4eb002bc6d828b0bd21e04ed286e68722ddc8ccbbb27ea980bf62e938377f96"
 RAW_DIR = Path(__file__).resolve().parents[1] / "data" / "raw"
 
 
 def checked_bytes(data):
     """Reject any change to the exact source file used in the presentation."""
     if sha256(data).hexdigest() != DIGEST:
-        raise ValueError("The CSV checksum differs from the pinned 2024 snapshot.")
+        raise ValueError("The CSV checksum differs from the pinned 2025 WTA snapshot.")
     return data
 
 

@@ -14,4 +14,4 @@ jobs:
           cache: pip
       - run: python -m pip install -r requirements.txt
       - run: python -m pytest -q
-      - run: python -m jupyter nbconvert --execute --to notebook --inplace --ExecutePreprocessor.timeout=120 notebooks/tennis_points.ipynb
+      - run: python -m jupyter nbconvert --execute --to notebook --inplace --ExecutePreprocessor.timeout=120 notebooks/one_set_away.ipynb
